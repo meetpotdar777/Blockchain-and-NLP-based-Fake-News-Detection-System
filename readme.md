@@ -1,10 +1,13 @@
 📰🧑‍💻 Blockchain and NLP based Fake News Detection System
+
 Project Overview
+
 In the current digital age, the rapid spread of misinformation and fake news poses significant challenges, impacting everything from political stability to public health. This project introduces a conceptual system that combines the power of Natural Language Processing (NLP) for identifying potentially fake news content with Blockchain technology to ensure an immutable and transparent record of news analyses.
 
 This system serves as a demonstration of how these two powerful technologies can work together to combat the issues surrounding misinformation by providing a verifiable history of news assessments.
 
 ✨ Features
+
 NLP-Powered News Analysis: Utilizes a simple NLP model to analyze textual news content and classify it as "Real" or "Fake" based on learned patterns.
 
 Confidence Scoring: Provides a confidence percentage with each prediction, indicating the model's certainty.
@@ -18,6 +21,7 @@ Intelligent Input Handling: Distinguishes between natural language inputs and no
 Command-Line Interface: A user-friendly console application for easy interaction.
 
 🧠 How It Works (High-Level)
+
 NLP Component (NLPDetector):
 
 Data Preprocessing: Cleans raw news text by converting it to lowercase, removing punctuation and numbers, eliminating common "stopwords," and standardizing words (lemmatization).
@@ -39,9 +43,11 @@ Immutability: Any attempt to alter a historical block would change its hash, bre
 Validity Check: The system can traverse the chain to verify that all hashes and links are intact, confirming data integrity.
 
 🚀 Setup and Installation
+
 To get this project up and running on your local machine, follow these steps:
 
 Clone the Repository (or Save the Code):
+
 If you have the code as a single file (main.py):
 
 Save the provided Python code into a file named main.py on your computer.
@@ -51,14 +57,17 @@ Install Python:
 Ensure you have Python 3.x installed. You can download it from python.org.
 
 Install Required Libraries:
+
 Open your terminal or command prompt, navigate to the directory where you saved main.py, and run:
 
 pip install nltk scikit-learn
 
 Download NLTK Data:
+
 The script will automatically attempt to download necessary NLTK data (stopwords, wordnet, omw-1.4) the first time it runs. Ensure you have an active internet connection when you run the script for the very first time for these downloads to succeed.
 
 🎮 Usage
+
 Navigate to the directory containing main.py in your terminal or command prompt and run the script:
 
 python main.py
@@ -75,9 +84,8 @@ Choose an option:
 4. Exit
 Enter your choice (1-4):
 
-1. Analyze new news article: Enter the news text you want to classify. The system will provide a prediction ("Real" or "Fake") along with a confidence score. This analysis will then be recorded on the blockchain.
-
-If you enter non-textual input (like numbers or math equations), the system will indicate that it cannot classify such input as it's designed for natural language.
+------------------------------------------------------------
+1. Analyze new news article: Enter the news text you want to classify. The system will provide a prediction ("Real" or "Fake") along with a confidence score. This analysis will then be recorded on the blockchain.If you enter non-textual input (like numbers or math equations), the system will indicate that it cannot classify such input as it's designed for natural language.
 
 2. View blockchain: Displays a detailed list of all news analysis records stored on the blockchain, showing their index, timestamp, data, and hashes.
 
@@ -86,6 +94,7 @@ If you enter non-textual input (like numbers or math equations), the system will
 4. Exit: Quits the application.
 
 ⚠️ Limitations
+
 This project is a simplified conceptual demonstration and has inherent limitations:
 
 Small Training Dataset: The NLP model is trained on a very small, hardcoded dataset. Real-world fake news detection requires massive, diverse, and constantly updated datasets for robust performance.
@@ -99,6 +108,7 @@ No Fact-Checking Integration: It doesn't integrate with external fact-checking d
 Limited Input Types: The NLP model is designed purely for textual input and will explicitly state if it cannot classify non-textual data. It does not perform validation of mathematical or other non-linguistic inputs.
 
 🔮 Future Enhancements
+
 Integrate Real Datasets: Load larger, publicly available fake news datasets (e.g., from Kaggle) from CSV files.
 
 Advanced NLP Models: Experiment with deep learning models like CNNs, LSTMs, or pre-trained transformer models (e.g., Hugging Face's transformers library) for significantly better accuracy.
